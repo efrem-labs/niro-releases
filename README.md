@@ -144,5 +144,3 @@ For installation and connection help, start with [the download page and FAQ](htt
 This public repository contains **Niro Bridge release binaries and product documentation**. The Niro iPhone app is distributed through the App Store. The application source code is not published here.
 
 Made by **EFREM Labs**.
-
-DPH-CLAIM-0359a963650171fe3976470751117ece
