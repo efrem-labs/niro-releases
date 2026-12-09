@@ -4,7 +4,7 @@
 
 Niro is a free iPhone companion for the coding agents running on your Mac. Pick up a session, send the next instruction, check progress, and switch between supported providers without staying at your desk.
 
-[**App Store**](https://apps.apple.com/app/niro/id6815434350) · [**Website**](https://niro.efremlee.com/?utm_source=github&utm_medium=referral&utm_campaign=niro_04_live) · [**Download Niro Bridge**](https://niro.efremlee.com/download/)
+[**App Store**](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [**Website**](https://niro.efremlee.com/?utm_source=github&utm_medium=referral&utm_campaign=niro_04_live) · [**Download Niro Bridge**](https://niro.efremlee.com/download/)
 
 **Enjoying NIRO?** Click **⭐ Star** in the top-right of this repository to support its independent development and help more developers discover it. Thank you!
 
@@ -15,7 +15,7 @@ Niro is a free iPhone companion for the coding agents running on your Mac. Pick 
 
 **Released November 14, 2026.** NIRO turns the AI coding agents running on your desktop into sessions you can genuinely continue from your iPhone. The app and its Mac Bridge are free; no NIRO account or in-app purchase is required.
 
-- **iPhone:** [NIRO 0.4.0 on the App Store](https://apps.apple.com/app/niro/id6815434350) (iOS 16+)
+- **iPhone:** [NIRO 0.4.0 on the App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) (iOS 16+)
 - **Mac:** [Download the latest Niro Bridge](https://niro.efremlee.com/download/) (currently 0.4.1; Apple silicon, macOS 13+)
 - **Official website / installation:** https://niro.efremlee.com/download/
 
@@ -125,7 +125,7 @@ NIRO 0.4.0 is free to use, with no NIRO account or in-app purchase required. Thi
 
 NIRO 0.4.0 已于 2026 年 11 月 14 日上架，正式支持 **DeepSeek Harness、Hermes、OpenCode、Qwen Code、Kimi Code、MiMo Desktop** 六种 Agent。
 
-- iPhone：[NIRO 0.4.0](https://apps.apple.com/cn/app/niro/id6815434350)，需 iOS 16 或更新版本。Mac：[下载最新版 NIRO Bridge](https://niro.efremlee.com/download/)，当前为 0.4.1，需 Apple 芯片和 macOS 13 或更新版本。
+- iPhone：[NIRO 0.4.0](https://apps.apple.com/cn/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8)，需 iOS 16 或更新版本。Mac：[下载最新版 NIRO Bridge](https://niro.efremlee.com/download/)，当前为 0.4.1，需 Apple 芯片和 macOS 13 或更新版本。
 - 跨项目、跨 Agent 全文搜索，查看会话、进度，并按各 Agent 实际能力继续任务。
 - OpenCode、DSH 已验证双向接续和支持的手机审批；Hermes 支持双向会话和多角色，暂不支持交互式手机审批。
 - Qwen Code、Kimi Code 支持本地接入，但桌面原生实时接续尚有缺口；MiMo 手机端不能原生新建会话、取消任务或审批。
