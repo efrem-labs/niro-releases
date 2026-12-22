@@ -1,6 +1,6 @@
 # NIRO 0.5.0 · Meet nia, your personal AI assistant
 
-[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0.dmg)
+[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-425.dmg)
 
 [![NIRO and nia — Pick up your AI chats on iPhone](assets/img/nia-050/share.jpg)](https://niro.efremlee.com/)
 
@@ -20,7 +20,7 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-425.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-425.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
 | Windows · ARM64 / x64 | ZIP in testing | Manage connections from the system tray and choose a window for desktop actions. |
 | Linux · Debian arm64 / amd64 | DEB in testing | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
@@ -75,7 +75,7 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 | 电脑系统 | 0.5.0 进度 | 使用方式 |
 | --- | --- | --- |
-| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
+| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-425.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-425.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
 | Windows · ARM64 / x64 | ZIP 测试中 | 在系统托盘管理连接，指定允许操作的窗口。 |
 | Linux · Debian arm64 / amd64 | DEB 测试中 | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
 
