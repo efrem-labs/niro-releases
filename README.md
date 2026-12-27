@@ -1,6 +1,6 @@
 # NIRO 0.5.0 · Meet nia, your personal AI assistant
 
-[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg)
+[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg)
 
 [![NIRO and nia — Pick up your AI chats on iPhone](assets/img/nia-050/share.jpg)](https://niro.efremlee.com/)
 
@@ -20,11 +20,11 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
+| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
-Build 473 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
+Build 474 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
 
 ### Pair your iPhone
 
@@ -45,7 +45,16 @@ Available actions depend on the integration, platform and permissions. Check the
 | Hermes | Verified bidirectional sessions and separate personas · interactive phone approvals are not available. |
 | Qwen Code | CLI integration · desktop-native live synchronization and approvals are not fully supported. |
 | Kimi Code | Local ACP integration · desktop-native live synchronization is not fully verified. |
-| MiMo Desktop | Access existing sessions · native session creation, cancellation and approvals are not available from the phone. |
+| MiMo Desktop | Open existing conversations. Phone creation, cancellation and approvals are unavailable. |
+| MiMo Code | Choose a local text model for nia. The model name shows which engine answers. Xiaomi’s metered API requires separate setup. |
+| Codex | Use a signed-in account for answers. Resume a supported conversation in its authorized project. |
+| Claude Code | Choose an available answer model. Project access for conversations is managed separately. |
+| Gemini CLI | Choose the configured local model. Gemini app and web chat history stay separate. |
+| Antigravity CLI | Choose an available Google Gemini model with your account. Model access and chat history are separate. |
+| WorkBuddy Code (CodeBuddy) | Check available answer models in Bridge. The desktop app alone does not grant conversation access. |
+| ZCode | Search authorized local conversation history where available. History access does not enable sending. |
+| Codex Cloud | Cloud tasks require a compatible Codex version and a configured environment. |
+| Gemini API · OpenAI API | Add your own key and set a budget. API usage may be billed separately from a subscription. |
 
 Workspace browsing, file reading, attachments, model selection and session removal vary by provider. Agent API keys and model configuration remain on the computer.
 
@@ -77,13 +86,30 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 | 电脑系统 | 0.5.0 进度 | 使用方式 |
 | --- | --- | --- |
-| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
+| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
 
-构建 473 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
+构建 474 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
 
 首次配对时让手机和电脑连入同一局域网，在电脑上允许连接。外出时让电脑保持唤醒，运行 Bridge，通过 Tailscale 等私有网络连接。请勿把 Bridge 端口直接暴露在公网。
+
+### 智能体与服务
+
+在电脑上连接模型后，在手机的「模型与服务 → 智能体」选择回答来源。
+
+| 智能体或服务 | 可用范围 |
+| --- | --- |
+| MiMo Desktop | 可查看已有会话，暂不支持在手机上新建、取消或审批。 |
+| MiMo Code | 连接本地文字模型后，可选 MiMo Code 为 nia 回答。实际模型名会一起显示。小米 API 需另配，按量计费。 |
+| Codex | 登录后可用于回答。项目授权后，可接续支持的原会话。 |
+| Claude Code | 可用模型可为 nia 回答，项目会话权限单独管理。 |
+| Gemini CLI | 使用已配置的本地模型，不导入 Gemini 网页和应用的聊天。 |
+| Antigravity CLI | 使用已登录账号可选的 Google Gemini 模型。可回答不代表可以读取历史。 |
+| WorkBuddy Code (CodeBuddy) | 在 Bridge 查看可用于回答的模型。安装桌面应用不会自动授权会话。 |
+| ZCode | 可在支持的环境中检索已授权的本地历史，读取权限不包含代发消息。 |
+| Codex Cloud | 云任务需要兼容的 Codex 版本及已配置的云环境。 |
+| Gemini API · OpenAI API | 使用自己的密钥并设置预算。API 费用可能与订阅分开计算。 |
 
 不同智能体支持的续接、审批和附件功能有所不同。Mac 上的 DeepSeek Harness 需要安装[本地伴随组件](#deepseek-harness-on-mac)。处理交互审批时请保持手机应用在前台并已连接。操作桌面需要电脑解锁并授权。第三方模型可能单独收费。
 
