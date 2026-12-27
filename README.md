@@ -20,11 +20,11 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
 | Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
-Build 473 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
+Build 473 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
 
 ### Pair your iPhone
 
@@ -77,11 +77,11 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 | 电脑系统 | 0.5.0 进度 | 使用方式 |
 | --- | --- | --- |
-| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
+| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
 | Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-473-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.473-2_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
 
-构建 473 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
+构建 473 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-473-r2.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
 
 首次配对时让手机和电脑连入同一局域网，在电脑上允许连接。外出时让电脑保持唤醒，运行 Bridge，通过 Tailscale 等私有网络连接。请勿把 Bridge 端口直接暴露在公网。
 
