@@ -1,6 +1,6 @@
 # NIRO 0.5.0 · Meet nia, your personal AI assistant
 
-[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg)
+[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg)
 
 [![NIRO and nia — Pick up your AI chats on iPhone](assets/img/nia-050/share.jpg)](https://niro.efremlee.com/)
 
@@ -20,11 +20,13 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
+| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
-Build 474 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
+Build 475 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
+
+Build 475 can compare availability across people and places before you choose a time. For local inference, set up a compatible model service on the computer running Bridge. Windows and Linux do not need a separate Mac. Model weights and agent clients are installed separately.
 
 ### Pair your iPhone
 
@@ -86,13 +88,15 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 | 电脑系统 | 0.5.0 进度 | 使用方式 |
 | --- | --- | --- |
-| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-474-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.474-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
+| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
 
-构建 474 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-474.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
+构建 475 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
 
 首次配对时让手机和电脑连入同一局域网，在电脑上允许连接。外出时让电脑保持唤醒，运行 Bridge，通过 Tailscale 等私有网络连接。请勿把 Bridge 端口直接暴露在公网。
+
+Build 475 可以根据你提供的时段核对人员和场地的空档。Windows 和 Linux 可使用各自电脑上的模型服务，无需另一台 Mac。请另行安装模型和智能体客户端。
 
 ### 智能体与服务
 
