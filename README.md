@@ -1,10 +1,12 @@
 # NIRO 0.5.0 · Meet nia, your personal AI assistant
 
-[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg)
+[中文说明](#中文说明) · [Website](https://niro.efremlee.com/) · [App Store](https://apps.apple.com/app/niro/id6815434350?pt=129428589&ct=niro_github&mt=8) · [Download Bridge for Mac](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478.dmg)
 
 [![NIRO and nia — Pick up your AI chats on iPhone](assets/img/nia-050/share.jpg)](https://niro.efremlee.com/)
 
-**iPhone 0.5.0 preview** · The nia features shown here require NIRO 0.5.0 on iPhone and a model or agent configured on your computer. The public App Store version is still 0.4.0.
+**NIRO 0.5.0 is now available on the App Store.** Meet Nia: ask about everyday tasks, switch between your configured AI models with continuity, and delegate work to supported desktop agents from your iPhone. Pair with the free Niro Bridge on macOS, Windows or Debian Linux. A running, reachable computer and a configured model or agent are required. Available actions vary by integration and permission.
+
+Free connects one computer; eligible users can start a 7-day non-renewing Pro trial. Lifetime Pro is a one-time purchase. Third-party service fees are separate.
 
 ## One idea, two conversations
 
@@ -20,13 +22,13 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
+| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
-Build 475 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
+Build 478 · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) for all five installers. After automatic login on Linux, choose **Unlock login keyring** in NIRO when prompted.
 
-Build 475 can compare availability across people and places before you choose a time. For local inference, set up a compatible model service on the computer running Bridge. Windows and Linux do not need a separate Mac. Model weights and agent clients are installed separately.
+The 0.5.0 release series can compare availability across people and places before you choose a time. For local inference, set up a compatible model service on the computer running Bridge. Windows and Linux do not need a separate Mac. Model weights and agent clients are installed separately.
 
 ### Pair your iPhone
 
@@ -72,7 +74,9 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 ## 中文说明
 
-**认识 nia，你的个人 AI 助理。** 离开电脑，也能在 iPhone 上找到刚才的对话，接着交代任务，查看进度和回复。以下功能需要 iPhone 版 NIRO 0.5.0 和电脑上已配置的模型或智能体。iPhone 新版目前为预览版，App Store 公开版仍为 0.4.0。
+**认识 nia，你的个人 AI 助理。** 离开电脑，也能在 iPhone 上找到刚才的对话，接着交代任务，查看进度和回复。以下功能需要 iPhone 版 NIRO 0.5.0 和电脑上已配置的模型或智能体。NIRO 0.5.0 已在 App Store 正式上线。可以在日常对话中处理事务，切换已配置的大脑并延续记忆，把复杂任务交给支持的桌面智能体。配合 macOS、Windows、Debian Linux 免费 Bridge 使用，电脑需保持运行且网络可达。各智能体功能与权限不同。
+
+免费版可连接一台电脑；符合条件的用户可开启 7 天 Pro 免费试用（不会自动续费），永久 Pro 一次性买断。第三方服务费用另计。
 
 ### 用《午夜电台》试一次任务交接
 
@@ -86,17 +90,17 @@ The installer only adds or updates Niro's own entry in that profile, keeps a bac
 
 ### 三个平台上的 Niro Bridge
 
-| 电脑系统 | 0.5.0 进度 | 使用方式 |
+| 电脑系统 | 0.5.0 下载 | 使用方式 |
 | --- | --- | --- |
-| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
-| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-475-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
-| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.475-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
+| Mac · Apple 芯片 · macOS 13 及以上 | [下载 DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478.dmg) · [校验值](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) | 安装包已签名并通过 Apple 公证，从菜单栏配对。 |
+| Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-x64.zip)（未签名 ZIP） | 在系统托盘管理连接，指定允许操作的窗口。 |
+| Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_amd64.deb)（DEB） | 支持任务交接和浏览器操作，桌面控制取决于显示服务。 |
 
-构建 475 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-475.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
+构建 478 · 五个安装包共用一份[SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) 校验清单。Linux 自动登录后如提示密钥环锁定，请在 NIRO 里点「解锁登录密钥环」。
 
 首次配对时让手机和电脑连入同一局域网，在电脑上允许连接。外出时让电脑保持唤醒，运行 Bridge，通过 Tailscale 等私有网络连接。请勿把 Bridge 端口直接暴露在公网。
 
-Build 475 可以根据你提供的时段核对人员和场地的空档。Windows 和 Linux 可使用各自电脑上的模型服务，无需另一台 Mac。请另行安装模型和智能体客户端。
+0.5.0 系列可以根据你提供的时段核对人员和场地的空档。Windows 和 Linux 可使用各自电脑上的模型服务，无需另一台 Mac。请另行安装模型和智能体客户端。
 
 ### 智能体与服务
 
@@ -121,9 +125,9 @@ Build 475 可以根据你提供的时段核对人员和场地的空档。Windows
 
 ## Support
 
-For installation and connection help, start with [the download page and FAQ](https://niro.efremlee.com/#faq-title) and the setup steps above. Keep the Mac and the chosen coding agents running, use the same LAN for pairing, and approve the phone on the Mac. DSH also needs its companion enabled · invalid OpenCode credentials must be corrected on the Mac. For remote access, check your own Tailscale/network reachability. For bug reports and questions, open an issue in this repository or read [SUPPORT.md](https://github.com/efrem-labs/niro-releases/blob/main/SUPPORT.md). Do not publish pairing tokens or provider credentials in support requests.
+For installation and connection help, start with [the download page and FAQ](https://niro.efremlee.com/#faq-title) and the setup steps above. Keep the paired computer and the chosen coding agents running, use the same LAN for pairing, and approve the phone on the computer. DSH on Mac also needs its companion enabled; invalid OpenCode credentials must be corrected on the host computer. For remote access, check your own Tailscale/network reachability. For bug reports and questions, open an issue in this repository or read [SUPPORT.md](https://github.com/efrem-labs/niro-releases/blob/main/SUPPORT.md). Do not publish pairing tokens or provider credentials in support requests.
 
-安装与连接问题请先查看[官网下载与常见问题](https://niro.efremlee.com/#faq-title)及上方设置步骤。首次配对时保持同一局域网、Mac 与代理运行，并在 Mac 上允许连接；DSH 还需伴随组件。请勿公开配对令牌或代理凭据。
+安装与连接问题请先查看[官网下载与常见问题](https://niro.efremlee.com/#faq-title)及上方设置步骤。首次配对时保持同一局域网、电脑与智能体运行，并在电脑上允许连接；Mac 上的 DSH 还需伴随组件。请勿公开配对令牌或代理凭据。
 
 ## About this repository
 
