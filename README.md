@@ -22,7 +22,7 @@ Two agents have a conversation called *Midnight Radio*. Pick the OpenCode thread
 
 | System | Bridge 0.5.0 | Where to start |
 | --- | --- | --- |
-| Mac · Apple silicon · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
+| Mac · Universal (Apple Silicon & Intel) · macOS 13+ | [Download DMG](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478.dmg) · [SHA-256](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/SHA256SUMS-0.5.0-478.txt) | Install the signed, Apple-notarized app and pair from the menu bar. |
 | Windows · ARM64 / x64 | [ARM64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-arm64.zip) · [x64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/Niro-Bridge-0.5.0-478-win-x64.zip) (unsigned ZIP) | Manage connections from the system tray and choose a window for desktop actions. |
 | Linux · Debian arm64 / amd64 | [arm64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_arm64.deb) · [amd64](https://github.com/efrem-labs/niro-releases/releases/download/v0.5.0/niro-bridge_0.5.0.rc.478-1_amd64.deb) (DEB) | Hand off tasks and use browser actions. Desktop control depends on the display server. |
 
